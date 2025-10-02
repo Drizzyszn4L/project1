@@ -1,0 +1,55 @@
+@media (max-width: 1024px) {
+  .navbar {
+    width: 1440px;
+  }
+  .p2 {
+    width: 1440px;
+  }
+  .part2 {
+    width: 1440px;
+  }
+  .dris2 {
+    width: 60vw;
+  }
+  .site {
+    width: 1440px;
+  }
+  .parent {
+    width: 1440px;
+  }
+  footer {
+    width: 1440px;
+  }
+  hr {
+    width: 1440px;
+  }
+}
+@media (max-width: 425px) {
+  header {
+    display: none;
+  }
+  /* .part2{
+        width: 768px;
+    } */
+    .dris2{
+        width: 175vw;
+    }
+    .think{
+        /* width: 20px; */
+    }
+    .mix{
+        display: none;
+    }
+    .lr>p{
+        display: none;
+    }
+    .dris3{
+        height: 90vh;
+    }
+    .center-text{
+        display: none;
+    }
+    .marquee>h2{
+        text-align: center;
+    }
+}
